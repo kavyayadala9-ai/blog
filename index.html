@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NSE Stock Analysis Blog</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div>
+        <p class="eyebrow">NSE Market Insights</p>
+        <h1>Stock Analysis Blog</h1>
+      </div>
+      <nav>
+        <a href="#overview">Overview</a>
+        <a href="#stocks">Top Picks</a>
+        <a href="#analysis">Analysis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="overview">
+      <div>
+        <span class="label">Daily NSE update</span>
+        <h2>Track India’s leading equities with actionable commentary.</h2>
+        <p>In-depth stock analysis, technical signals, and market commentary for NSE-listed companies. See which sectors are showing strength and what investors should watch today.</p>
+        <a class="button" href="#stocks">Explore top sectors</a>
+      </div>
+      <div class="hero-card">
+        <h3>Market snapshot</h3>
+        <ul>
+          <li>Sensex: <strong>72,450</strong> (+0.64%)</li>
+          <li>Nifty 50: <strong>21,900</strong> (+0.59%)</li>
+          <li>FII Flow: <strong>₹1,100 Cr inflow</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="container section" id="stocks">
+      <div class="section-heading">
+        <h2>Top NSE picks</h2>
+        <p>Stocks worth watching today based on momentum, earnings catalysts, and technical setup.</p>
+      </div>
+      <div class="stock-grid" id="stock-grid"></div>
+    </section>
+
+    <section class="container section analysis" id="analysis">
+      <h2>Analysis highlights</h2>
+      <article>
+        <h3>Reliance Industries</h3>
+        <p>Reliance continues to lead the energy and retail segment with strong Q4 outlook. Watch the key support near ₹2,950 and resistance around ₹3,150.</p>
+      </article>
+      <article>
+        <h3>Tata Motors</h3>
+        <p>EV demand and margin recovery are driving Tata Motors. The stock is forming a higher base, making ₹500 an important support level after recent consolidation.</p>
+      </article>
+      <article>
+        <h3>Infosys</h3>
+        <p>Broad-based IT spending helps Infosys maintain steady revenue growth. A breakout above ₹1,800 can signal renewed buying pressure.</p>
+      </article>
+    </section>
+
+    <section class="container section newsletter">
+      <div>
+        <h2>Need daily NSE insights?</h2>
+        <p>Subscribe for concise market commentary, stock watchlists, and strategy notes tailored for Indian equity investors.</p>
+      </div>
+      <form id="subscribe-form">
+        <input type="email" id="email" placeholder="Enter your email" required />
+        <button type="submit">Subscribe</button>
+      </form>
+      <p class="form-message" id="form-message"></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 NSE Stock Analysis Blog. For educational and informational purposes only.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
